@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita Nasional - DispenadRbx</title>
+    <style>
+        :root {
+            --dark-blue: #0A1931;
+            --mid-blue: #150E56;
+            --light-blue: #189AB4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* Gradasi halus biru tua ke biru muda */
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--mid-blue) 50%, var(--light-blue) 100%);
+            background-attachment: fixed;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #D4F1F4;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Glassmorphism Card Style */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .card h2 {
+            border-bottom: 2px solid var(--light-blue);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        /* Chain of Command Styles */
+        .coc-grid, .berjasa-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .personnel-card {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border-left: 4px solid var(--light-blue);
+        }
+
+        .personnel-card h3 {
+            color: #75E6DA;
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .personnel-card p {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            font-size: 1rem;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        button {
+            background-color: var(--light-blue);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #05445E;
+        }
+
+        .btn-delete {
+            background-color: #D9534F;
+            padding: 5px 10px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        .btn-delete:hover {
+            background-color: #C9302C;
+        }
+
+        /* News Display Styles */
+        #news-list {
+            margin-top: 1.5rem;
+        }
+
+        .news-item {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 4px solid #75E6DA;
+        }
+
+        .news-item h3 {
+            color: #D4F1F4;
+            margin-bottom: 10px;
+        }
+
+        .news-date {
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.5);
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Berita Nasional - Dispenad</h1>
+        <p>[RI] TNI Angkatan Darat - Divisi Penerangan</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Keterangan Dispenad</h2>
+            <p>Dinas Penerangan Angkatan Darat (Dispenad) merupakan badan pelaksana pusat di tingkat Mabesad yang berkedudukan langsung di bawah Kepala Staf Angkatan Darat. Dalam ranah DispenadRbx, kami bertugas menyampaikan informasi, berita nasional, serta mempublikasikan kebijakan dan kegiatan operasional [RI] TNI Angkatan Darat kepada publik dan seluruh jajaran.</p>
+        </div>
+
+        <div class="card">
+            <h2>Struktur Chain of Command</h2>
+            <div class="coc-grid">
+                <div class="personnel-card">
+                    <h3>Kadispenad</h3>
+                    <p>Sersan Satu Inf. Voltma54</p>
+                </div>
+                <div class="personnel-card">
+                    <h3>Kasubdis AD</h3>
+                    <p>Unknown</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Anggota Yang Telah Berjasa</h2>
+            <p style="margin-bottom: 15px; color: #D4F1F4;">Penghargaan setinggi-tingginya diberikan kepada para perwira berikut atas dedikasi dan pengabdiannya:</p>
+            <div class="berjasa-grid">
+                <div class="personnel-card" style="border-left-color: #FFD700;">
+                    <h3 style="color: #FFD700;">Kehormatan Penuh</h3>
+                    <p>Brigadir Jenderal (Purn). Veymour</p>
+                </div>
+                <div class="personnel-card" style="border-left-color: #C0C0C0;">
+                    <h3 style="color: #C0C0C0;">Pengabdian Luar Biasa</h3>
+                    <p>Kolonel Inf. Felixxor_</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Portal Berita Nasional</h2>
+            
+            <div style="background: rgba(0,0,0,0.2); padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                <h3 style="margin-bottom: 15px; font-size: 1.1rem;">📝 Upload Berita Baru</h3>
+                <form id="newsForm">
+                    <div class="form-group">
+                        <label for="judul">Judul Berita:</label>
+                        <input type="text" id="judul" required placeholder="Masukkan judul berita...">
+                    </div>
+                    <div class="form-group">
+                        <label for="konten">Isi Berita:</label>
+                        <textarea id="konten" required placeholder="Masukkan isi laporan atau berita lengkap..."></textarea>
+                    </div>
+                    <button type="submit">Publikasikan Berita</button>
+                </form>
+            </div>
+
+            <div id="news-list">
+                <div class="news-item">
+                    <h3>Pembaruan Sistem DispenadRbx</h3>
+                    <div class="news-date">Dipublikasikan pada: Baru saja</div>
+                    <p>Selamat datang di portal informasi resmi DispenadRbx. Sistem publikasi berita baru telah diaktifkan untuk memudahkan pelaporan dan transparansi informasi di lingkungan [RI] TNI AD.</p>
+                    <button class="btn-delete" onclick="hapusBerita(this)">Hapus Berita</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 DispenadRbx - [RI] TNI Angkatan Darat. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Mengambil elemen form dan tempat daftar berita
+        const newsForm = document.getElementById('newsForm');
+        const newsList = document.getElementById('news-list');
+
+        // Event listener saat form di-submit
+        newsForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Mencegah halaman me-refresh
+
+            // Mengambil nilai input
+            const judul = document.getElementById('judul').value;
+            const konten = document.getElementById('konten').value;
+            
+            // Mendapatkan waktu saat ini
+            const tanggal = new Date().toLocaleString('id-ID', { 
+                weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' 
+            });
+
+            // Membuat elemen div baru untuk berita
+            const newsItem = document.createElement('div');
+            newsItem.classList.add('news-item');
+
+            // Memasukkan HTML ke dalam div berita baru
+            newsItem.innerHTML = `
+                <h3>${judul}</h3>
+                <div class="news-date">Dipublikasikan pada: ${tanggal} WIB</div>
+                <p>${konten.replace(/\n/g, '<br>')}</p>
+                <button class="btn-delete" onclick="hapusBerita(this)">Hapus Berita</button>
+            `;
+
+            // Menambahkan berita baru ke tumpukan paling atas (prepend)
+            newsList.prepend(newsItem);
+
+            // Mengosongkan form setelah upload
+            newsForm.reset();
+        });
+
+        // Fungsi untuk menghapus berita
+        function hapusBerita(tombol) {
+            if(confirm("Apakah Anda yakin ingin menghapus berita ini?")) {
+                const artikel = tombol.parentElement;
+                artikel.remove();
+            }
+        }
+    </script>
+</body>
+</html>
